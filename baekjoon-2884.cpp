@@ -1,0 +1,17 @@
+#include <iostream>
+#include <stdio.h>
+ 
+using namespace std;
+
+int main() {
+  ios_base::sync_with_stdio(false);
+  cin.tie(nullptr);
+  cout.tie(nullptr);
+
+  string id;
+  cin >> id;
+  cout << id << "??!" << '\n';
+  
+
+  return 0;
+}
